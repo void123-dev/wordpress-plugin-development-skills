@@ -13,9 +13,7 @@ description: Verify a PHP change, merge candidate, or release with configured sy
 4. Run relevant automated and focused runtime tests plus packaging checks.
 5. Classify every failure or omission and return the gate state with evidence.
 
-Review the diff; syntax-check changed PHP; run coding standards/compatibility; static analysis; relevant tests; then project build/package and focused WordPress runtime checks. Run auto-fixers only when requested or within implementation and review their diff. Never weaken levels or add suppressions merely to turn the gate green.
-
-Do not run unrelated auto-fixes. Never weaken levels or add suppressions, baselines, or broad exclusions merely to turn the gate green.
+Run auto-fixers only when requested or within an implementation task, and review their diff. Never weaken levels or add suppressions, baselines, or broad exclusions merely to turn the gate green.
 
 ## Output
 
