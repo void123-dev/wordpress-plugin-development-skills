@@ -1,5 +1,7 @@
 # Admin Search Everywhere quality gate
 
+> **Snapshot warning:** Verify this snapshot against the target repository before relying on versions, supported runtimes, commands, tests, file layout, or tool levels. Prefer current repository instructions, plugin metadata, Composer configuration, and executable quality-tool configuration over this prose.
+
 - PHP >=8.2; WP >=6.0.
 - PHPCS: WordPress-Core, WordPress-Extra, PHPCompatibilityWP; testVersion 8.2-; WP minimum 6.0; configured naming/file/Yoda exceptions are local policy.
 - PHPStan level 5 with phpstan-wordpress; bootstrap, Includes, Templates, and uninstall covered; `treatPhpDocTypesAsCertain=false`.

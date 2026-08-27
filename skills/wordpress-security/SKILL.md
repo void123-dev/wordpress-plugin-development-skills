@@ -1,11 +1,17 @@
 ---
 name: wordpress-security
-description: Audit or harden WordPress plugins across authorization, CSRF, input handling, output encoding, SQL, AJAX/REST, files, secrets, caching, and data exposure. Use when security is primary; do not widen ordinary feature work into a full audit.
+description: Audit or harden a WordPress plugin across authorization, CSRF, input handling, output encoding, SQL, AJAX/REST, files, secrets, caching, and data exposure. Use when a security assessment or remediation is explicitly requested, not for routine feature work.
 ---
 
 # WordPress Plugin Security
 
-Model actors, entry points, protected data/objects, trust boundaries, and state changes. Trace external values to sinks.
+## Workflow
+
+1. Define scope, actors, entry points, protected data/objects, trust boundaries, and state changes.
+2. Trace untrusted values through authorization, normalization, storage/query execution, caching, and output.
+3. Test plausible abuse scenarios and distinguish exploitable defects from defense-in-depth.
+4. Apply scoped hardening only when remediation is requested.
+5. Verify affected behavior and report findings, fixes, and untested boundaries.
 
 - Check endpoint and object-level capabilities. Prefer capabilities over roles. Nonces verify intent/session context, not permission.
 - Require nonces for state changes and authenticated AJAX; do not use them as an authorization substitute.
@@ -15,6 +21,8 @@ Model actors, entry points, protected data/objects, trust boundaries, and state 
 - Prevent unauthorized discovery; dimension caches by permission/site/user when output varies.
 - Validate uploads, paths, redirects, outbound URLs, and deserialization; never log secrets/nonces/credentials.
 
-Report exploit preconditions, boundary, impact, confidence, and minimal remediation; distinguish defense-in-depth from demonstrated exploitability.
+## Output
+
+For each issue report severity, location, exploit preconditions, affected boundary, impact, minimal remediation, and confidence. Explicitly distinguish demonstrated exploitability, plausible risk, and defense-in-depth. State when no actionable issue is found and list untested boundaries.
 
 For Admin Search Everywhere, read [references/admin-search-everywhere.md](references/admin-search-everywhere.md).

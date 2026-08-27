@@ -2,6 +2,8 @@
 
 Project-specific; do not apply these identifiers elsewhere.
 
+> **Snapshot warning:** Verify this snapshot against the target repository before relying on versions, supported runtimes, commands, tests, file layout, or tool levels. Prefer current repository instructions, plugin metadata, Composer configuration, and executable quality-tool configuration over this prose.
+
 - `void123-dev/admin-search-everywhere`; package `alexim/advanced-admin-search`; namespace `Alexim\AdminSearchEverywhere`; text domain `admin-search-everywhere`; plugin 0.9.5-alpha; WP 6.0+; PHP 8.2+; admin-only.
 - Preserve explicit bootstrap loading, `LSPD_` classes, singleton modules, and idempotent `init()`; no autoloader/container/framework migration unless requested.
 - Preserve pipeline: AdminPage/AjaxController → SearchRequestNormalizer → SearchService → DbWorker → templates or JSON.
